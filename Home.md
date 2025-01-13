@@ -5,6 +5,7 @@ La paleta de colores del proyecto es la siguiente:
 - Plum (web) E7A7F1
 - Vista Blue 8EA4D2
 - Marian Blue 2F418F
+
 Para una mejor visualización de la paleta visitar el siguiente enlace:
 https://coolors.co/800f2f-ce2d4f-e7a7f1-8ea4d2-2f418f
 
