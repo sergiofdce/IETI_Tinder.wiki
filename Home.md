@@ -25,3 +25,6 @@ Ejemplo:
 ![image](https://github.com/user-attachments/assets/20b7f85e-4e0c-47ba-abcd-9614a29c7899)
 
 Enlace: https://fonts.google.com/specimen/Roboto?selection.family=Funnel+Display:wght@300..800|Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900
+
+# Algoritmo
+Calcula la distancia entre el usuario y el objetivo usando la fórmula Haversine
