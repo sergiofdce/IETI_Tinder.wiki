@@ -27,4 +27,8 @@ Ejemplo:
 Enlace: https://fonts.google.com/specimen/Roboto?selection.family=Funnel+Display:wght@300..800|Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900
 
 # Algoritmo
-Calcula la distancia entre el usuario y el objetivo usando la fórmula Haversine
+Nuestro algoritmo tiene en cuenta dos elementos: la cantidad de Likes que dan los usuarios y la distancia.
+La cantidad de Likes que dan los usuarios pesa el 70% del orden y la distancia pesa el 30% restante. 
+Este algoritmo pretende mostrar primero los usuarios que dan más Likes, evitando los usuarios más quisquillosos hacemos que el usuario final tenga más probabilidad de recibir un match.
+Para calcular la distancia entre el usuario y el objetivo usamos la fórmula del semiverseno o Haversine:
+https://es.wikipedia.org/wiki/F%C3%B3rmula_del_semiverseno
